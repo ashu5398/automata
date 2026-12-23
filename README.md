@@ -44,29 +44,32 @@ There is no Automata account, and your requests go straight to the model you cho
 ## Install (about five minutes, all on the phone)
 
 You need an Android 11+ phone and an API key from one model provider. Getting a key is covered
-in step 4.
+in step 6.
 
-**1. Download.** On your phone, open the [latest release](../../releases/latest) and tap the
-file ending in `.apk`.
+**1. Pause Play Protect.** Open the **Play Store**, tap your profile icon, tap **Play Protect**,
+tap the gear icon, switch off **Scan apps with Play Protect** and choose to pause it. Automata is
+not on Google Play, so Play Protect would otherwise block it; see
+[Why not on Google Play](#why-not-on-google-play). Turn it back on once Automata is installed.
 
-**2. Install.** Open the downloaded file. The first time, Android asks whether your browser may
-install apps: allow it, go back, and tap **Install**. If Play Protect says it does not know the
-app, choose **Install anyway**. Automata is not on Google Play; see [Why not on Google Play](#why-not-on-google-play).
+**2. Download.** On your phone, open the [latest release](../../releases/latest) and tap
+`automata.apk`.
 
-**3. Open Automata.** The **Finish setup** card lists what is left. Do them from top to bottom:
+**3. Install.** Open the downloaded file. The first time, Android asks whether your browser may
+install apps: allow it, go back, and tap **Install**.
+
+**4. Allow restricted settings.** Open your phone's **Settings → Apps → Automata**, tap the three
+dots in the top corner and choose **Allow restricted settings**. Android needs this before an app
+installed outside the Play Store can use accessibility. You only do this once.
+
+**5. Open Automata.** The **Finish setup** card lists what is left. Do them from top to bottom:
 
 | Step | What to do |
 |---|---|
 | Turn on the accessibility service | Tap **Open settings**, find **Automata agent** under installed apps, and switch it on. |
 | Allow the microphone | Tap **Allow**. Skip it if you only want to type. |
-| Choose a model | See step 4. |
+| Choose a model | See step 6. |
 
-> **The switch is greyed out, or Android says "Restricted setting"?** Android protects
-> accessibility from apps installed outside the Play Store. Open your phone's **Settings → Apps →
-> Automata**, tap the three dots in the top corner, choose **Allow restricted settings**, then go
-> back and switch the service on. You only do this once.
-
-**4. Choose a model.** In the **Model** card pick a provider, paste its key, and switch on
+**6. Choose a model.** In the **Model** card pick a provider, paste its key, and switch on
 "I agree to send this to …". Automata fills in a suggested model for you.
 
 <p align="center">
@@ -83,7 +86,7 @@ app, choose **Install anyway**. Automata is not on Google Play; see [Why not on 
 These are developer keys, billed by the provider for what you use. A ChatGPT, Claude or Gemini
 app subscription does not include one.
 
-**5. Try it.** When the badge at the top says **Ready**, tap one of the examples, or tap
+**7. Try it.** When the badge at the top says **Ready**, tap one of the examples, or tap
 **Listen** and speak.
 
 ## Using it
@@ -197,6 +200,7 @@ This is early software. Watch it work, and do not trust or leave it alone with m
 | Problem | Fix |
 |---|---|
 | Accessibility switch is greyed out | **Settings → Apps → Automata → ⋮ → Allow restricted settings**, then try again. |
+| Android will not install the APK | Pause Play Protect first: **Play Store → profile icon → Play Protect → gear icon → Scan apps with Play Protect**. Turn it back on afterwards. |
 | The service turns itself off, or the bar reacts late | Your phone is putting Automata to sleep. Exclude it from battery saving. On Samsung: **Settings → Battery → Background usage limits → Never sleeping apps**. |
 | Talk does nothing | Allow the microphone for Automata in **Settings → Apps → Automata → Permissions**. |
 | "Could not load models" | Check the key, your connection, and that the key's account has credit. |
