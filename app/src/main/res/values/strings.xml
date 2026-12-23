@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Automata</string>
+    <string name="a11y_service_label">Automata agent</string>
+    <string name="a11y_service_description">Automata reads what is on screen and performs taps, typing and scrolling that you ask for by voice or text. It acts only while a request you started is running. Password fields are never read.</string>
+</resources>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <!-- Automata: you speak (the waves), it taps (the pointer). -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#9333EA"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" rx="24" fill="url(#bg)"/>
+  <g transform="translate(6 1.5)">
+  <!-- sound waves, opening away from the pointer's tip -->
+  <path d="M31.5 49.5 A16 16 0 0 1 49.5 31.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.95" stroke-width="4.4" stroke-linecap="round"/>
+  <path d="M22.5 51.5 A25.5 25.5 0 0 1 51.5 22.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="4.4" stroke-linecap="round"/>
+  <!-- pointer -->
+  <path d="M45 45 L45 78 L54 69.6 L60.2 83.4 L66.4 80.6 L60.4 67 L72.6 67 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+  </g>
+</svg>

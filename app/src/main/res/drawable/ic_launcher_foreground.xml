@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Automata's mark: you speak (the waves), it taps (the pointer). Source: art/automata-logo.svg -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:translateX="6" android:translateY="1.5">
+        <path android:pathData="M31.5,49.5A16,16 0,0 1,49.5 31.5"
+            android:strokeColor="#F2FFFFFF" android:strokeWidth="4.4" android:strokeLineCap="round" />
+        <path android:pathData="M22.5,51.5A25.5,25.5 0,0 1,51.5 22.5"
+            android:strokeColor="#8CFFFFFF" android:strokeWidth="4.4" android:strokeLineCap="round" />
+        <path android:pathData="M45,45L45,78L54,69.6L60.2,83.4L66.4,80.6L60.4,67L72.6,67Z"
+            android:fillColor="#FFFFFFFF" android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="2.4" android:strokeLineJoin="round" />
+    </group>
+</vector>

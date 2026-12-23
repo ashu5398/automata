@@ -1,0 +1,14 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.kotlin/
+app/.cxx/
+keystore.properties
+*.jks
+*.keystore
+release-assets/
+.DS_Store
+brag-output/
+.claude/
